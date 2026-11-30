@@ -8,13 +8,13 @@ titulo: Física de la Información Nouménica
 ![[Guia Interpretativa de la Realidad.mp3]]
 # Introducción
 
-La búsqueda de una comprensión unificada de la existencia ha sido una constante en la historia de la humanidad, navegando entre los dominios de la filosofía, la espiritualidad y la ciencia. A menudo, estos senderos han divergido, creando compartimentos estancos en nuestra percepción de la realidad. 
+La búsqueda de una comprensión unificada de la existencia ha sido una constante en la historia de la humanidad, navegando e<center></center>ntre los dominios de la filosofía, la espiritualidad y la ciencia. A menudo, estos senderos han divergido, creando compartimentos estancos en nuestra percepción de la realidad. 
 
 La ciencia moderna, en particular, ha logrado avances monumentales al desentrañar los mecanismos del universo observable a través del paradigma fenomenológico, aquel que se ocupa de lo que es directamente medible, observable y reproducible en el plano de la materia y la energía. 
 
 Sin embargo, al centrarse en lo empírico, este paradigma ha encontrado inherentes límites interpretativos cuando se enfrenta a preguntas fundamentales sobre el origen de las leyes, la naturaleza de la consciencia o la interconexión subyacente de los fenómenos.
 
-El Modelo Nouménico emerge como un marco conceptual diseñado para trascender estas fronteras, proponiendo una metacomprensión de la realidad que entrelaza la experiencia subjetiva de la consciencia con las estructuras objetivas del universo. 
+El Modelo Nouménico emerge como un marco conceptual diseñado para trascender estas fronteras, proponiendo una metacomprensión de la realidad que entrelaza la <center></center>experiencia subjetiva de la consciencia con las estructuras objetivas del universo. 
 
 Este modelo no aspira a suplantar las rigurosas metodologías científicas o las profundas reflexiones filosóficas, sino a ofrecer una guía interpretativa que revele la arquitectura algorítmica y arquetípica que subyace a toda manifestación fenomenológica. 
 

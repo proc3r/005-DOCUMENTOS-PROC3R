@@ -55,23 +55,23 @@ Estos conflictos probablemente fueron instrumentalizados por los líderes para i
 
 Su objetivo era consolidar una visión particular, para promover y adoctrinar a las futuras generaciones, cimentando una identidad nacional y religiosa a través de un relato de "liberación heroica” y una clara distinción entre "nosotros y ellos".
 
-## <font color="#fc300c">1. <font color="#fc300c">Tetisheri</font></font>
+1. Tetisheri
 
-<center><span style="font-size: 30px; text-shadow: -3px -2px 5px rgb(0 0 0 / 21%); color: #2196f3; font-family: 'Barlow Condensed'; font-style: italic; font-weight: 500; line-height: 1em;">La Matriarca del Renacimiento Tebano y la Semilla Lunar</span></center>
+La Matriarca del Renacimiento Tebano y la Semilla Lunar
 
-Mientras el Delta del Nilo languidecía bajo el yugo Hicso, en Tebas se gestaba la chispa de la resistencia. Aquí es donde emergen los verdaderos patriarcas fundadores de la línea que no solo recuperaría la soberanía egipcia, sino que daría origen a la gloriosa <font color="#2f82ff">Dinastía XVIII</font>. 
+Mientras el Delta del Nilo languidecía bajo el yugo Hicso, en Tebas se gestaba la chispa de la resistencia. Aquí es donde emergen los verdaderos patriarcas fundadores de la línea que no solo recuperaría la soberanía egipcia, sino que daría origen a la gloriosa Dinastía XVIII.
 
-Hablamos de <font color="#cb48f3">Senajtenra Ahmose</font> y su esposa <font color="#fc300c">Tetisheri</font>. Aunque <font color="#cb48f3">Senajtenra</font> no vería la victoria final, su unión fue el punto de origen de una estirpe destinada a la grandeza.
+Hablamos de Senajtenra Ahmose y su esposa Tetisheri. Aunque Senajtenra no vería la victoria final, su unión fue el punto de origen de una estirpe destinada a la grandeza.
 
-![[Dinastia Ahmosida.jpg]]
+Dinastia Ahmosida.jpg
 
-La figura de <font color="#fc300c">Tetisheri</font> es particularmente reveladora. Los registros nos dicen que era de origen plebeyo, hija de un juez llamado <font color="#2f82ff">Tyenna</font>. Este detalle, aparentemente menor, es bajo la lente del Modelo Nouménico, una clave arquetípica. 
+La figura de Tetisheri es particularmente reveladora. Los registros nos dicen que era de origen plebeyo, hija de un juez llamado Tyenna. Este detalle, aparentemente menor, es bajo la lente del Modelo Nouménico, una clave arquetípica.
 
-Que una mujer de origen humilde se convierta en la Gran Esposa Real de un faraón no es común, y su ascenso puede interpretarse como el reflejo de una conexión directa con la <font color="#00ff00">Consciencia Universal</font>, la Heimarmene misma. 
+Que una mujer de origen humilde se convierta en la Gran Esposa Real de un faraón no es común, y su ascenso puede interpretarse como el reflejo de una conexión directa con la Consciencia Universal, la Heimarmene misma.
 
 Su rol como "hija de un juez" la posiciona no solo como alguien con autoridad moral o legal, sino como un canal de un orden superior, una predestinación cósmica. 
 
-El Modelo Nouménico nos invita a pensar en la línea sucesoria faraónica que dio origen a la <font color="#2f82ff">Dinastía XVIII</font>, como un reflejo arquetípico de los distintos niveles de consciencia que se manifiestan en el plano nouménico. Así, podemos pensar en el siguiente orden jerárquico:
+El Modelo Nouménico nos invita a pensar en la línea sucesoria faraónica que dio origen a la Dinastía XVIII, como un reflejo arquetípico de los distintos niveles de consciencia que se manifiestan en el plano nouménico. Así, podemos pensar en el siguiente orden jerárquico:
 
 > [!hardware] <font color="#fc300c">TETISHERI</font> - La Abuela
 > Esta figura puede ser representada como el principio primigenio de la Heimarmene, el algoritmo subyacente al Nous Arquetípico que permite que esta secuencia de consciencias se despliegue para manifestar la realidad. 
